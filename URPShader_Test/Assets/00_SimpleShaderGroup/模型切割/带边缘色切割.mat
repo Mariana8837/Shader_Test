@@ -67,7 +67,7 @@ Material:
     m_Ints: []
     m_Floats:
     - Vector1_3105623A: 1.63
-    - Vector1_3618273C: -0.08
+    - Vector1_3618273C: 0.16
     - Vector1_E0F975F5: 0.03
     - _AlphaClip: 0
     - _Blend: 0
